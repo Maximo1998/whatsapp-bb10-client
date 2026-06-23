@@ -2,6 +2,8 @@
 
 An Android app that runs on BlackBerry 10's Android runtime, connecting to a self-hosted WhatsApp server bridge.
 
+[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/maxlakh1m)
+
 ## Requirements
 
 - BlackBerry 10 device with Android runtime (BB10.3+)
