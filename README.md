@@ -1,8 +1,8 @@
 # WhatsApp Client for BlackBerry 10
+[![License: MIT](https://img.shields.io/badge/License-MIT-brightgreen.svg)](LICENSE) [![Platform](https://img.shields.io/badge/Platform-BlackBerry%2010-000000?logo=android&logoColor=white)]() [![Release](https://img.shields.io/github/v/release/Maximo1998/whatsapp-bb10-client)](https://github.com/Maximo1998/whatsapp-bb10-client/releases) [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-%23FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/maxlakh1m)
+
 
 An Android app that runs on BlackBerry 10's Android runtime, connecting to a self-hosted WhatsApp server bridge.
-
-[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/maxlakh1m)
 
 ## Requirements
 
